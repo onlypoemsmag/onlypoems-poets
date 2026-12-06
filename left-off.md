@@ -1,14 +1,20 @@
 # Left off the wall
 
-Rewritten by the rebuild. 251 poets are on the wall.
+Rewritten by the rebuild. 272 poets are on the wall.
 
-## No portrait (3)
+## No portrait (9)
 
 They appear the moment a photo goes on their record.
 
 - Anisha Jain
 - Chris Watkins
 - Ed Hamilton
+- Hannah Weiner
+- J Brooke
+- José Felipe Ozuna
+- Lena Rubin
+- Michael Quattrone
+- Yasmine Bolden
 
 ## Portrait but no poem (0)
 
