@@ -1,6 +1,6 @@
 # Left off the wall
 
-Rewritten by the rebuild. 272 poets are on the wall.
+Rewritten by the rebuild. 273 poets are on the wall.
 
 ## No portrait (9)
 
